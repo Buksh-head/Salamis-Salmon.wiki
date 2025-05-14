@@ -66,6 +66,7 @@ Bluetooth: For Bluetooth communication, BLE supports low data rates. 0.2 kbps pe
 5. BLE broadcast interval: Broadcasts atleasts once every 5 seconds +- 10%.
 6. Sensor Node: The GPS allows accurate geotagging within +- 3m.
 
+### Algorithms schemes used
 
 ## Equipment
 * Thing52
