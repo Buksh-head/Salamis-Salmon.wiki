@@ -5,7 +5,16 @@ Each Sensor Node gathers critical environmental parameters like location, temper
 
 The ultimate goal is to provide intelligent insights—such as gas build-up or environmental instability—through a heat map and live dashboard interface, enabling emergency response teams to quickly assess risks and prioritise action.
 
-# Block Diagram
+# Deliverables and Key Performance Indicator
+1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
+2. Environmental Heatmap & Activity Dashboard: Updates within 5s of new data received; supports visualisation of atleast 2 sensor nodes.
+3. Web Based Dashboard: Accessible in real-time, can visualise all sensor data.
+4. Sensor reading accuracy: Within +-5% calibrated reference on datasheet
+5. BLE broadcast interval: Broadcasts atleasts once every 5 seconds +- 10%.
+6. Sensor Node: The GPS allows accurate geotagging within +- 3m.
+
+# System Overview
+## Block Diagram
 ![image](https://github.com/user-attachments/assets/764116a6-9bf4-4c92-abf7-20502f6e24d0)
 
 ## Flow charts
@@ -21,6 +30,33 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ### Wifi Communication 
 ![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
 
+# System Integration
+* **SAM-M8Q (GPS Board):** UART
+* **AWR1843 mmWave Boost Radar:** SPI
+* **Thingy52 - BME680, Temperature and Humidity sensor:** I2C
+
+# Wireless Network Communications
+## Network Topology
+The system uses a hierarchical star topology with a mobile relay:
+
+- Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
+
+- The mobile node then forwards the data to a Base Node via Bluetooth.
+
+- The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
+
+## IoT Protocols Used
+**Wi-Fi (for base node communication):** This will be the primary protocol for communication between the base node and the web dashboard.
+
+**Bluetooth Low Energy (BLE):** BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52) and then to the base node (M5 Core 2). 
+
+**MQTT Protocol:** MQTT (Message Queuing Telemetry Transport) will be used as the message protocol to publish sensor data to the web dashboard. 
+
+## Data Rate Requirements
+**Wi-Fi:** For communication between the base node and web dashboard, the data rate requirement can be modest (a few KB/s). This is enough for sending data logs or sensor readings, such as temperature, humidity, or gas concentrations. Assuming an update rate of 5 seconds and future proofing for more nodes, a rate of 0.95 kbps can be used.
+
+**Bluetooth:** For Bluetooth communication, BLE supports low data rates. 0.2 kbps per Sensor Node to Mobile Node will be used based on a update rate of every 5 seconds. 0.8 kbps from Mobile Node to Base node based on an update rate of 5 seconds.
+
 # DIKW Pyramid Abstraction
 **Data:** Raw sensor readings 
 
@@ -29,6 +65,10 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 **Knowledge:** Heatmaps showing gas build-up or unstable areas and Web Dashboard showing sensor readings.
 
 **Wisdom:** Emergency teams prioritise zones base
+
+# Algorithms schemes used
+Sensor data is embedded in a lightweight **blockchain** ledger to ensure tamper-proof logging. Allowing reliable verification of data integrity in disconnected or high-risk environments. This ensures environmental readings remain trustworthy for emergency response and post-event analysis.
+
 
 # Project Management
 ```mermaid
@@ -65,43 +105,6 @@ gantt
     Project Milestone Presentation           :milestone, 2025-05-15, 0d
     Submission                               :milestone, 2025-05-30, 0d
 ```
-# Algorithms schemes used
-Sensor data is embedded in a lightweight **blockchain** ledger to ensure tamper-proof logging. Allowing reliable verification of data integrity in disconnected or high-risk environments. This ensures environmental readings remain trustworthy for emergency response and post-event analysis.
-
-# System Integration
-* **SAM-M8Q (GPS Board):** UART
-* **AWR1843 mmWave Boost Radar:** SPI
-* **Thingy52 - BME680, Temperature and Humidity sensor:** I2C
-
-# Wireless Network Communications
-## Network Topology
-The system uses a hierarchical star topology with a mobile relay:
-
-- Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
-
-- The mobile node then forwards the data to a Base Node via Bluetooth.
-
-- The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
-
-## IoT Protocols Used
-**Wi-Fi (for base node communication):** This will be the primary protocol for communication between the base node and the web dashboard.
-
-**Bluetooth Low Energy (BLE):** BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52) and then to the base node (M5 Core 2). 
-
-**MQTT Protocol:** MQTT (Message Queuing Telemetry Transport) will be used as the message protocol to publish sensor data to the web dashboard. 
-
-## Data Rate Requirements
-**Wi-Fi:** For communication between the base node and web dashboard, the data rate requirement can be modest (a few KB/s). This is enough for sending data logs or sensor readings, such as temperature, humidity, or gas concentrations. Assuming an update rate of 5 seconds and future proofing for more nodes, a rate of 0.95 kbps can be used.
-
-**Bluetooth:** For Bluetooth communication, BLE supports low data rates. 0.2 kbps per Sensor Node to Mobile Node will be used based on a update rate of every 5 seconds. 0.8 kbps from Mobile Node to Base node based on an update rate of 5 seconds.
-
-# Deliverables and Key Performance Indicator
-1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
-2. Environmental Heatmap & Activity Dashboard: Updates within 5s of new data received; supports visualisation of atleast 2 sensor nodes.
-3. Web Based Dashboard: Accessible in real-time, can visualise all sensor data.
-4. Sensor reading accuracy: Within +-5% calibrated reference on datasheet
-5. BLE broadcast interval: Broadcasts atleasts once every 5 seconds +- 10%.
-6. Sensor Node: The GPS allows accurate geotagging within +- 3m.
 
 # Equipment
 * Thing52
