@@ -47,16 +47,27 @@ AWR1843 mmWave Boost Radar: SPI
 Thingy52 - BME680, Temperature and Humidity sensor: I2C
 
 ### Wireless Network Communications
-What is the network topology or IoT protocols used? 
+## Network Topology
+The system uses a hierarchical star topology with a mobile relay:
 
-What protocols are used and how?
+Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
 
-Protocols used: MQTT
+The mobile node then forwards the data to a Base Node via Bluetooth.
 
+The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
 
-What sort of data rate is required?
+##IoT Protocols Used
+Wi-Fi (for base node communication): This will be the primary protocol for communication between the base node and the web dashboard.
 
-You must also include a message protocol diagram.
+Bluetooth Low Energy (BLE): BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52) and then to the base node (M5 Core 2). 
+
+MQTT Protocol: MQTT (Message Queuing Telemetry Transport) will be used as the message protocol to publish sensor data to the web dashboard. 
+
+## Data Rate Requirements
+Wi-Fi: For communication between the base node and web dashboard, the data rate requirement can be modest (a few KB/s). This is enough for sending data logs or sensor readings, such as temperature, humidity, or gas concentrations. Assuming an update rate of 5 seconds and future proofing for more nodes, a rate of 0.95 kbps can be used.
+
+Bluetooth: For Bluetooth communication, BLE supports low data rates. 0.2 kbps per Sensor Node to Mobile Node will be used based on a update rate of every 5 seconds. 0.8 kbps from Mobile Node to Base node based on an update rate of 5 seconds.
+
 
 ## Wifi Communication 
 ![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
