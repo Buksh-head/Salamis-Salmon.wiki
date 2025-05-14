@@ -30,7 +30,7 @@ aa
 ```mermaid
 ---
 config:
-  theme: neo
+  theme: cybernetic
 ---
 gantt
     title CSSE4011 Project Timeline (Starting May 12, 2025)
