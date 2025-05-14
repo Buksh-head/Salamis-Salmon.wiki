@@ -73,7 +73,7 @@ Bluetooth: For Bluetooth communication, BLE supports low data rates. 0.2 kbps pe
 ![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
 
 
-### Deliverables and Key Performance Indicator
+### Deliverables and Key Performance Indicators
 1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
 2. Environmental Heatmap & Activity Dashboard: Updates within 5s of new data received; supports visualisation of atleast 2 sensor nodes.
 3. Web Based Dashboard: Accessible in real-time, can visualise all sensor data.
