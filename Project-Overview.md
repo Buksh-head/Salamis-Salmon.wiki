@@ -33,7 +33,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 # System Integration
 * **SAM-M8Q (GPS Board):** UART 
-* **BME680, Temperature and Humidity sensor:** I2C
+* **EFR32MG12 Thunderboard (SLTB004A): Temperature, Humidity, Pressure:** I2C
 
 # Wireless Network Communications
 
