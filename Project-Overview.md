@@ -32,9 +32,8 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
 
 # System Integration
-* **SAM-M8Q (GPS Board):** UART
-* **AWR1843 mmWave Boost Radar:** SPI
-* **Thingy52 - BME680, Temperature and Humidity sensor:** I2C
+* **SAM-M8Q (GPS Board):** UART 
+* **BME680, Temperature and Humidity sensor:** I2C
 
 # Wireless Network Communications
 
@@ -113,7 +112,6 @@ gantt
 # Equipment
 * Thing52
 * M5 Core2
-* SAM-M8Q (GPS Board)
-* WR1843 mmWave Boost Radar
+* SAM-M8Q (GPS Board) 
 * 2 x nrf52840 DK
 * laptop for web-dashboard
