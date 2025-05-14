@@ -41,43 +41,29 @@ gantt
     Initial System Design                    :active, 2025-05-15, 2025-05-18
     Project Milestone Prep                   :2025-05-15, 2025-05-16
 
-   
-```mermaid
----
-config:
-  theme: neo
----
-gantt
-    title CSSE4011 Project Timeline (Starting May 12, 2025)
-    dateFormat  YYYY-MM-DD
-    excludes    weekends
-
-    section Planning
-    Research and Planning                    :done, 2025-05-12, 3d
-    System Design + Architecture             :active, 2025-05-15, 2025-05-18
-    Project Milestone Preparation            :2025-05-15, 2025-05-15
-
-    section Sensor System
-    BLE Sensor Node Setup                    :2025-05-19, 2d
-    GPS Integration                          :2025-05-21, 2d
-    Sensor Data Logging                      :2025-05-23, 2d
-
-    section Actuator System (Heatmap)
-    Data Aggregation                         :2025-05-26, 1d
-    Heatmap Algorithm Development            :2025-05-27, 1d 
-
-    section Communications and UI
-    BLE to Base Node Communication           :2025-05-21, 2d
-    MQTT Setup and Testing                   :2025-05-26, 2d
-    Web Dashboard UI                         :2025-05-27, 2d
+    section Development
+    Mobile Node BLE Setup                    :2025-05-19, 2d
+    Sensor Node Data Acquisition             :2025-05-21, 2d
+    GPS Integration (Sensor Node)            :2025-05-23, 1d
+    BLE to Base Node Communication           :2025-05-26, 1d
+    MQTT + Web Dashboard                     :2025-05-27, 2d
+    Data Processing & Heatmap Display        :2025-05-29, 1d
 
     section Milestones
+    Project Milestone Presentation           :milestone, 2025-05-15, 0d
+    BLE Communication Verified               :milestone, 2025-05-20, 0d
+    Sensor Data Logged                       :milestone, 2025-05-23, 0d
+    Full Node Chain Tested                   :milestone, 2025-05-27, 0d
+    Heatmap Display Functional               :milestone, 2025-05-29, 0d
+    Final Submission                         :milestone, 2025-05-30, 0d
+    section Milestones
+
     Project Milestone Presentation           :milestone, 2025-05-15, 0d
     Submission                               :milestone, 2025-05-30, 0d
 ```
 
 # System Integration
-* ** SAM-M8Q (GPS Board):** UART
+* **SAM-M8Q (GPS Board):** UART
 * **AWR1843 mmWave Boost Radar:** SPI
 * **Thingy52 - BME680, Temperature and Humidity sensor:** I2C
 
@@ -112,8 +98,6 @@ The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using M
 4. Sensor reading accuracy: Within +-5% calibrated reference on datasheet
 5. BLE broadcast interval: Broadcasts atleasts once every 5 seconds +- 10%.
 6. Sensor Node: The GPS allows accurate geotagging within +- 3m.
-
-## Algorithms schemes used
 
 # Equipment
 * Thing52
