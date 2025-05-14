@@ -42,29 +42,34 @@ gantt
     excludes    weekends
     section Planning
     Research and Planning                    :done, 2025-05-12, 3d
-    Project Milestone Prep                   :crit, 2025-05-13, 2025-05-16
-    section Audio System
-    Speaker driver & volume control          :2025-05-14, 3d
-    Announcements over speaker               :2025-05-16, 2d
-    Volume control w/ Ultrasonic     :2025-05-19, 3d
-    section Ultrasonic System
-    Ultrasonic gesture recognition           :2025-05-14, 3d
-    section SDR and Plane Tracking
-    RTL2832U dongle driver                   :2025-05-14, 4d
-    Kalman filter with SDR + ADS-B           :2025-05-19, 3d
-    Plane tracking w/ Kalman filter          :2025-05-22, 4d
-    section Communication and UI
-    Dashboard display >1Hz                   :2025-05-27, 3d
-    MQTT node communication                  :2025-05-21, 4d
+    Initial System Design                    :active, 2025-05-15, 2025-05-18
+    Project Milestone Prep                   :2025-05-15, 2025-05-16
+
+    section Development
+    Mobile Node BLE Setup                    :2025-05-19, 2d
+    Sensor Node Data Acquisition             :2025-05-21, 2d
+    GPS Integration (Sensor Node)            :2025-05-23, 1d
+    BLE to Base Node Communication           :2025-05-26, 1d
+    MQTT + Web Dashboard                     :2025-05-27, 2d
+    Data Processing & Heatmap Display        :2025-05-29, 1d
+
     section Milestones
-    Project Milestone Presentation           :milestone, 2025-05-16, 0d
+    Project Milestone Presentation           :milestone, 2025-05-15, 0d
+    BLE Communication Verified               :milestone, 2025-05-20, 0d
+    Sensor Data Logged                       :milestone, 2025-05-23, 0d
+    Full Node Chain Tested                   :milestone, 2025-05-27, 0d
+    Heatmap Display Functional               :milestone, 2025-05-29, 0d
+    Final Submission                         :milestone, 2025-05-30, 0d
+    section Milestones
+
+    Project Milestone Presentation           :milestone, 2025-05-15, 0d
     Submission                               :milestone, 2025-05-30, 0d
 ```
 
 ## System Integration
-SAM-M8Q (GPS Board): UART
-AWR1843 mmWave Boost Radar: SPI
-Thingy52 - BME680, Temperature and Humidity sensor: I2C
+#SAM-M8Q (GPS Board): UART
+#AWR1843 mmWave Boost Radar: SPI
+#Thingy52 - BME680, Temperature and Humidity sensor: I2C
 
 ## Wireless Network Communications
 ### Network Topology
