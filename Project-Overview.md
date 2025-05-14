@@ -112,6 +112,6 @@ gantt
 # Equipment
 * Thing52
 * M5 Core2
-* SAM-M8Q (GPS Board) 
-* 2 x nrf52840 DK
+* 2x SAM-M8Q (GPS Board) 
+* 2x EFR32MG12 Thunderboard (SLTB004A)
 * laptop for web-dashboard
