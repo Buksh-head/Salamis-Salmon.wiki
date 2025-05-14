@@ -30,6 +30,37 @@ Knowledge: Heatmaps showing gas build-up or unstable areas and Web Dashboard sho
 
 Wisdom: Emergency teams prioritise zones base
 
+## Project Management
+```mermaid
+---
+config:
+  theme: neo
+---
+gantt
+    title CSSE4011 Project Timeline (Starting May 12, 2025)
+    dateFormat  YYYY-MM-DD
+    excludes    weekends
+    section Planning
+    Research and Planning                    :done, 2025-05-12, 3d
+    Project Milestone Prep                   :crit, 2025-05-13, 2025-05-16
+    section Audio System
+    Speaker driver & volume control          :2025-05-14, 3d
+    Announcements over speaker               :2025-05-16, 2d
+    Volume control w/ Ultrasonic     :2025-05-19, 3d
+    section Ultrasonic System
+    Ultrasonic gesture recognition           :2025-05-14, 3d
+    section SDR and Plane Tracking
+    RTL2832U dongle driver                   :2025-05-14, 4d
+    Kalman filter with SDR + ADS-B           :2025-05-19, 3d
+    Plane tracking w/ Kalman filter          :2025-05-22, 4d
+    section Communication and UI
+    Dashboard display >1Hz                   :2025-05-27, 3d
+    MQTT node communication                  :2025-05-21, 4d
+    section Milestones
+    Project Milestone Presentation           :milestone, 2025-05-16, 0d
+    Submission                               :milestone, 2025-05-30, 0d
+```
+
 ## System Integration
 SAM-M8Q (GPS Board): UART
 AWR1843 mmWave Boost Radar: SPI
