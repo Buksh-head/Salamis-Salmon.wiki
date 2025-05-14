@@ -16,7 +16,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 # System Overview
 ## Block Diagram
 ![image](https://github.com/user-attachments/assets/764116a6-9bf4-4c92-abf7-20502f6e24d0)
-![image](https://github.com/user-attachments/assets/d30daed6-164a-4c21-a42b-2c9ff5ade1ee)
+![image](https://github.com/user-attachments/assets/7198117f-bafa-4edf-b0ee-0e811f2be720)
 
 ## Flow charts
 ### Base Node
