@@ -36,6 +36,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 * **Thingy52 - BME680, Temperature and Humidity sensor:** I2C
 
 # Wireless Network Communications
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/main/assets/msg_protocol.png)
 ## Network Topology
 The system uses a hierarchical star topology with a mobile relay:
 
