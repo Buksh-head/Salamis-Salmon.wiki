@@ -30,7 +30,8 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ![image](https://github.com/user-attachments/assets/92ee73e4-7a1c-4ec9-a4f5-4f07a64c112a)
 
 ### Wifi Communication 
-![image](https://github.com/user-attachments/assets/5e493cac-d44a-4626-ae53-03d43ba26cad)
+![image](https://github.com/user-attachments/assets/26cf679e-96b0-47f4-901c-a488a14c4c6c)
+
 
 
 # System Integration
