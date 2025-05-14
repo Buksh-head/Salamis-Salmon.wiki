@@ -37,7 +37,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 # Wireless Network Communications
 
-![image](https://github.com/Buksh-head/Salamis-Salmon/blob/main/assets/msg_protocol.png)
+![](https://github.com/Buksh-head/Salamis-Salmon/blob/main/assets/msg_protocol.png)
 
 ## Network Topology
 The system uses a hierarchical star topology with a mobile relay:
