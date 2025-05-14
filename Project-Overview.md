@@ -18,6 +18,9 @@ aa
 #### Sensor Node
 ![image](https://github.com/user-attachments/assets/f68a2e1d-6365-4dc5-ab59-7845604cec45)
 
+### Wifi Communication 
+![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
+
 ## DIKW Pyramid Abstraction
 Data: Raw sensor readings 
 
@@ -55,8 +58,6 @@ Wi-Fi: For communication between the base node and web dashboard, the data rate 
 Bluetooth: For Bluetooth communication, BLE supports low data rates. 0.2 kbps per Sensor Node to Mobile Node will be used based on a update rate of every 5 seconds. 0.8 kbps from Mobile Node to Base node based on an update rate of 5 seconds.
 
 
-### Wifi Communication 
-![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
 
 ## Deliverables and Key Performance Indicator
 1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
