@@ -18,14 +18,14 @@ Responsible for WiFi communication between M5 Core2 and web-dashboard, Bluetooth
 
 ### Flow charts
 
-## Base Node
+#### Base Node
 ![image](https://github.com/user-attachments/assets/0a10bd2c-b1df-495d-a97e-f6cf7797fe65)
 
-## Mobile Node
+#### Mobile Node
 ![image](https://github.com/user-attachments/assets/71e62679-5797-4b84-9068-aa4558d27f0e)
 
 
-## Sensor Node
+#### Sensor Node
 ![image](https://github.com/user-attachments/assets/f68a2e1d-6365-4dc5-ab59-7845604cec45)
 
 
