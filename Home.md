@@ -3,13 +3,13 @@ Disaster Relief Sensor Mapping - The system is designed to collect critical envi
 
 ## Team Members
 ### Hamza Khurram - 
-Responsible for
+Responsible for blockchain + bluetooth from sensor node to thing52?
 
 ### Adnaan Buksh - 47435568
-Responsible for
+Responsible for heatmap + gps integration?
 
 ### Jeremy Tatham - 
-Responsible for
+Responsible for WiFi communication between M5 Core2 and web-dashboard, Bluetooth communication  between Thing52 and base node, sensor integration on sensor node.
 
 ## Project Descriptions
 
