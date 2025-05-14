@@ -56,7 +56,7 @@ The mobile node then forwards the data to a Base Node via Bluetooth.
 
 The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
 
-##IoT Protocols Used
+## IoT Protocols Used
 Wi-Fi (for base node communication): This will be the primary protocol for communication between the base node and the web dashboard.
 
 Bluetooth Low Energy (BLE): BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52) and then to the base node (M5 Core 2). 
