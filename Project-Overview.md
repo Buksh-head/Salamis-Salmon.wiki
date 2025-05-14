@@ -20,16 +20,18 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 ## Flow charts
 ### Base Node
-![image](https://github.com/user-attachments/assets/0a10bd2c-b1df-495d-a97e-f6cf7797fe65)
+![image](https://github.com/user-attachments/assets/13c94599-1a24-459b-a6ac-d3852896eda6)
+
 
 ### Mobile Node
-![image](https://github.com/user-attachments/assets/71e62679-5797-4b84-9068-aa4558d27f0e)
-
+![image](https://github.com/user-attachments/assets/4a58d947-5b1b-4c9b-bc2d-bfb5b67e42fc)
+ 
 ### Sensor Node
-![image](https://github.com/user-attachments/assets/f68a2e1d-6365-4dc5-ab59-7845604cec45)
+![image](https://github.com/user-attachments/assets/92ee73e4-7a1c-4ec9-a4f5-4f07a64c112a)
 
 ### Wifi Communication 
-![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
+![image](https://github.com/user-attachments/assets/5e493cac-d44a-4626-ae53-03d43ba26cad)
+
 
 # System Integration
 * **SAM-M8Q (GPS Board):** UART 
