@@ -21,10 +21,6 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ### Wifi Communication 
 ![image](https://github.com/user-attachments/assets/e0a0cd2e-b588-49ad-8e5b-45743bfd01ff)
 
-# Wireless Network Communication
-
-# Algorithms schemes used
-
 # DIKW Pyramid Abstraction
 **Data:** Raw sensor readings 
 
@@ -69,6 +65,7 @@ gantt
     Project Milestone Presentation           :milestone, 2025-05-15, 0d
     Submission                               :milestone, 2025-05-30, 0d
 ```
+# Algorithms schemes used
 
 # System Integration
 * **SAM-M8Q (GPS Board):** UART
