@@ -71,11 +71,11 @@ gantt
 ## Network Topology
 The system uses a hierarchical star topology with a mobile relay:
 
-Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
+- Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
 
-The mobile node then forwards the data to a Base Node via Bluetooth.
+- The mobile node then forwards the data to a Base Node via Bluetooth.
 
-The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
+- The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
 
 ## IoT Protocols Used
 **Wi-Fi (for base node communication):** This will be the primary protocol for communication between the base node and the web dashboard.
