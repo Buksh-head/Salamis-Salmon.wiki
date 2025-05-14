@@ -66,6 +66,7 @@ gantt
     Submission                               :milestone, 2025-05-30, 0d
 ```
 # Algorithms schemes used
+Sensor data is embedded in a lightweight **blockchain** ledger to ensure tamper-proof logging. Allowing reliable verification of data integrity in disconnected or high-risk environments. This ensures environmental readings remain trustworthy for emergency response and post-event analysis.
 
 # System Integration
 * **SAM-M8Q (GPS Board):** UART
