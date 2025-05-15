@@ -20,13 +20,13 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 ## Flow charts
 ### Base Node
-![image](https://github.com/user-attachments/assets/13c94599-1a24-459b-a6ac-d3852896eda6)
+![image](assets/base_node.png)
 
 ### Mobile Node
-![image](https://github.com/user-attachments/assets/4a58d947-5b1b-4c9b-bc2d-bfb5b67e42fc)
+![image](assets/mobile_node.png)
  
 ### Sensor Node
-![image](https://github.com/user-attachments/assets/92ee73e4-7a1c-4ec9-a4f5-4f07a64c112a)
+![image](assets/sensor_node.png)
 
 ### Wifi + BLE Operation on Base Node
 ![image](https://github.com/user-attachments/assets/26cf679e-96b0-47f4-901c-a488a14c4c6c)
