@@ -15,12 +15,12 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 # System Overview
 ## Block Diagram
-![image](https://github.com/Buksh-head/Salamis-Salmon/blob/2a217d787bb22cf716b1d756cea5dfe7f7b552f0/assets/system_block_diagram.png)
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/2011ff80b83d8b2a28c7b3ad3a10f30d8d3fc19a/assets/system_block_diagram.png)
 ![image](https://github.com/user-attachments/assets/5bb563e0-6fee-4a06-9bb6-957bf1554d5e)
 
 ## Flow charts
 ### Base Node
-![image](https://github.com/Buksh-head/Salamis-Salmon/blob/4a26c2300c7d37e1f5e8aa5b42f9db5b7e65e78b/assets/base_node.png)
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/2011ff80b83d8b2a28c7b3ad3a10f30d8d3fc19a/assets/base_node.png)
 
 ### Mobile Node
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/4a26c2300c7d37e1f5e8aa5b42f9db5b7e65e78b/assets/mobile_node.png)
