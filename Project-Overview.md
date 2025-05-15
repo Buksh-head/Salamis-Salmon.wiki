@@ -20,13 +20,13 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 ## Flow charts
 ### Base Node
-![image](assets/base_node.png)
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/base_node.png)
 
 ### Mobile Node
-![image](assets/mobile_node.png)
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/mobile_node.png)
  
 ### Sensor Node
-![image](assets/sensor_node.png)
+![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/sensor_node.png)
 
 ### Wifi + BLE Operation on Base Node
 ![image](https://github.com/user-attachments/assets/26cf679e-96b0-47f4-901c-a488a14c4c6c)
