@@ -7,7 +7,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 # Deliverables and Key Performance Indicator
 1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
-2. Environmental Heatmap & Activity Dashboard: Updates within 5s of new data received; supports visualisation of atleast 2 sensor nodes.
+2. Environmental Heatmap & Activity Dashboard: Updates within 5s of new data received; supports visualisation of at least 2 sensor nodes.
 3. Web Based Dashboard: Accessible in real-time, can visualise all sensor data.
 4. Sensor reading accuracy: Within +-5% calibrated reference on datasheet
 5. BLE broadcast interval: Broadcasts atleasts once every 5 seconds +- 10%.
