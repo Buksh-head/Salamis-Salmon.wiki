@@ -28,7 +28,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ### Sensor Node
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/sensor_node.png)
 
-### Wifi + BLE Operation on Base Node
+### Wifi + BLE Operation on Mobile Node
 ![image](https://github.com/user-attachments/assets/3096677c-ec25-43a3-a54e-7441b56ea968)
 
 
