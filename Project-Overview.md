@@ -29,7 +29,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/sensor_node.png)
 
 ### Wifi + BLE Operation on Mobile Node
-![image](https://github.com/user-attachments/assets/7d2a14d1-4a1a-405c-9c75-5f3b653aa24e)
+![image](https://github.com/user-attachments/assets/3096677c-ec25-43a3-a54e-7441b56ea968)
 
 
 # System Integration
@@ -38,7 +38,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 
 # Wireless Network Communications
 
-![msg_protocol](https://github.com/user-attachments/assets/8696879f-9d56-4650-bb02-1665b7c80f40)
+![image](https://github.com/user-attachments/assets/7d2a14d1-4a1a-405c-9c75-5f3b653aa24e)
 
 ## Network Topology
 The system uses a hierarchical star topology with a mobile relay:
