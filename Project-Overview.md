@@ -16,7 +16,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 # System Overview
 ## Block Diagram
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/2a217d787bb22cf716b1d756cea5dfe7f7b552f0/assets/system_block_diagram.png)
-![image](https://github.com/user-attachments/assets/7d2a14d1-4a1a-405c-9c75-5f3b653aa24e)
+![image](https://github.com/user-attachments/assets/7198117f-bafa-4edf-b0ee-0e811f2be720)
 
 ## Flow charts
 ### Base Node
@@ -29,8 +29,7 @@ The ultimate goal is to provide intelligent insights—such as gas build-up or e
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/ffe9ed2f86ed27df685976339e5afa8f0cc7d7d6/assets/sensor_node.png)
 
 ### Wifi + BLE Operation on Mobile Node
-![image](https://github.com/user-attachments/assets/3096677c-ec25-43a3-a54e-7441b56ea968)
-
+![image](https://github.com/user-attachments/assets/7d2a14d1-4a1a-405c-9c75-5f3b653aa24e)
 
 
 # System Integration
