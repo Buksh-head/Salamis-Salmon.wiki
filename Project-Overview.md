@@ -45,19 +45,19 @@ The system uses a hierarchical star topology with a mobile relay:
 
 - Sensor Nodes communicate via Bluetooth Low Energy (BLE) to a mobile node.
 
-- The mobile node then forwards the data to a Base Node via Bluetooth.
+- The mobile node then forwards the data to the PC via Wifi (MQTT protocol).
 
-- The Base Node connects to the Web Dashboard via Wi-Fi and publishes data using MQTT.
+- The PC adds the data to the blockchain ledger, web dashboard, and sends to base node for visualisation.
 
 ## IoT Protocols Used
-**Wi-Fi (for base node communication):** This will be the primary protocol for communication between the base node and the web dashboard.
+**Wi-Fi (for base node communication):** This will be the primary protocol for communication between the mobile node and the web dashboard.
 
-**Bluetooth Low Energy (BLE):** BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52) and then to the base node (M5 Core 2). 
+**Bluetooth Low Energy (BLE):** BLE will be used to transmit data from each sensor node to the Mobile node (Thingy52). 
 
-**MQTT Protocol:** MQTT (Message Queuing Telemetry Transport) will be used as the message protocol to publish sensor data to the web dashboard. 
+**MQTT Protocol:** MQTT (Message Queuing Telemetry Transport) will be used as the message protocol to publish sensor data to the PC (web dashboard and blockchain ledger). 
 
 ## Data Rate Requirements
-**Wi-Fi:** For communication between the base node and web dashboard, the data rate requirement can be modest (a few KB/s). This is enough for sending data logs or sensor readings, such as temperature, humidity, or gas concentrations. Assuming an update rate of 5 seconds and future proofing for more nodes, a rate of 0.95 kbps can be used.
+**Wi-Fi:** For communication between the mobile node and PC, the data rate requirement can be modest (a few KB/s). This is enough for sending data logs or sensor readings, such as temperature, humidity, or gas concentrations. Assuming an update rate of 5 seconds and future proofing for more nodes, a rate of 0.95 kbps can be used.
 
 **Bluetooth:** For Bluetooth communication, BLE supports low data rates. 0.2 kbps per Sensor Node to Mobile Node will be used based on a update rate of every 5 seconds. 0.8 kbps from Mobile Node to Base node based on an update rate of 5 seconds.
 
@@ -71,7 +71,7 @@ The system uses a hierarchical star topology with a mobile relay:
 **Wisdom:** Emergency teams prioritise zones base
 
 # Algorithms schemes used
-Sensor data is embedded in a lightweight **blockchain** ledger to ensure tamper-proof logging. Allowing reliable verification of data integrity in disconnected or high-risk environments. This ensures environmental readings remain trustworthy for emergency response and post-event analysis.
+Sensor data is embedded in a **blockchain** ledger to ensure tamper-proof logging. Allowing reliable verification of data integrity in disconnected or high-risk environments. This ensures environmental readings remain trustworthy for emergency response and post-event analysis.
 
 
 # Project Management
@@ -111,7 +111,7 @@ gantt
 ```
 
 # Equipment
-* Thing52
+* Thingy52
 * M5 Core2
 * 2x SAM-M8Q (GPS Board) 
 * 2x EFR32MG12 Thunderboard (SLTB004A)
