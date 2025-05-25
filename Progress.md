@@ -14,3 +14,9 @@ Git created
 - Mobile and Base node Basically done
 - Wifi on M5 core2 Not working -> Moving to BLE 
 
+### 25/05/2025
+- Base node sending via BLE and UART
+- M Core updating grid via BLE
+- Phone is sending GPS data via app
+- GPS module starting to work
+
