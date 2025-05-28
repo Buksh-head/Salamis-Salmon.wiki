@@ -12,7 +12,9 @@ Git created
 ### 23/05/2025
 - Heat map on M5 core2 done
 - Mobile and Base node Basically done
-- Wifi on M5 core2 Not working -> Moving to BLE 
+- Wifi connectivity on M5 core2 working
+- MQTT not able to be setup on M5 core2 -> Moving to HTTP server
+- HTTP server not able to be setup -> Moving to BLE 
 
 ### 25/05/2025
 - Base node sending via BLE and UART
