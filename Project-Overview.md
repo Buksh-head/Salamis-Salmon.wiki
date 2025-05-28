@@ -12,7 +12,7 @@ This project implements a wireless environmental monitoring system designed for 
 # System Overview
 ## Block Diagram
 ![image](https://github.com/Buksh-head/Salamis-Salmon/blob/2011ff80b83d8b2a28c7b3ad3a10f30d8d3fc19a/assets/system_block_diagram.png)
-![image](https://github.com/user-attachments/assets/5bb563e0-6fee-4a06-9bb6-957bf1554d5e)
+![image](https://github.com/user-attachments/assets/708a22e6-e1e7-4f54-aa40-597c21fe0c70)
 
 ## Flow charts
 ### Base Node
