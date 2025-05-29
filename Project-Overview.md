@@ -1,5 +1,6 @@
 # Description
 This project implements a wireless environmental monitoring system designed for hazardous or inaccessible areas, such as disaster zones. It consists of five interconnected node types: Sensor Nodes, a Mobile Relay Node, a Base Node, a Viewer Node, and a PC Node. Sensor Nodes are deployed throughout the environment to measure temperature, humidity, gas concentrations, and motion, periodically broadcasting this data via Bluetooth Low Energy (BLE). A drone-mounted Mobile Relay Node captures these broadcasts and attaches GPS coordinates before forwarding the data to the Base Node. The Base Node relays the information to a Viewer Node for real-time heatmap visualisation and to a PC Node over UART. The PC Node logs all sensor data to a local Ethereum blockchain for tamper-proof verification, stores it in InfluxDB, and visualises it using Grafana. For redundancy, the data is also saved to a USB drive. This system enables real-time monitoring and secure data logging, providing emergency response teams with actionable insights into environmental risks such as gas build-up or structural instability.
+![image](https://github.com/user-attachments/assets/f05d3cdc-f13c-4287-901d-3ff66e8859a2)
 
 # Deliverables and Key Performance Indicator
 1. Mobile Node with BLE: Less then 2s average connection time to sensor nodes; 
