@@ -9,4 +9,4 @@ Responsible for blockchain, and gps.
 Responsible for heatmap, and sensors.
 
 ### Jeremy Tatham - 47446957
-Responsible for WiFi communication between mobile node and PC, PC to web dashboard.
+Responsible for WiFi communication between mobile node and PC, PC to web dashboard and blockchain.
